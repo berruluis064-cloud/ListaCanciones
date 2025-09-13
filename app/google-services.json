@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1036430329147",
+    "project_id": "listacanciones-52e49",
+    "storage_bucket": "listacanciones-52e49.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1036430329147:android:469e820f232924592aa31e",
+        "android_client_info": {
+          "package_name": "com.example.listacanciones"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBoiZsYeT6RmPKp4oit6U3yvtGzw3injY8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
